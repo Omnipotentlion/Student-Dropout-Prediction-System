@@ -55,7 +55,7 @@ View the interactive dashboard:
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000` in your browser.
+Then open `https://dropout-insight-dash.lovable.app` in your browser.
 
 ## Features
 
